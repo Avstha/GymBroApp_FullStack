@@ -34,7 +34,7 @@ return (
     <Logo />
     <Text style={{ color: 'white', fontSize: 40, textAlign: 'center', marginVertical: 40 }}>{format(seconds)}</Text>
 
-    <View style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:8 }}>
+    <View style={{ display:'flex', flexDirection:'row', alignItems:'center', justifyContent:'center', gap:8 }}>
         <TouchableOpacity onPress={start} style={{display:'flex', backgroundColor: 'green', padding: 10, borderRadius: 10 }}>
             <Text style={{ textAlign: 'center', fontSize: 20 }}>Start</Text>
         </TouchableOpacity>
