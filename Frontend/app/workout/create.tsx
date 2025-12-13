@@ -19,7 +19,7 @@ body: JSON.stringify({ title, details })
 
 
 return (
-<View style={{ flex: 1, backgroundColor: 'black', padding: 20 }}>
+<View style={{ flex: 1, backgroundColor: 'black', padding: 20,  display:'flex', flexDirection:'column', justifyContent:'space-between' }}>
 <Logo />
 <TextInput placeholder="Enter Title" value={title} onChangeText={setTitle} placeholderTextColor="#777" style={{ backgroundColor: '#111', color: 'white', padding: 15, borderRadius: 10, marginBottom: 20 }} />
 <TextInput placeholder="Enter Details" value={details} onChangeText={setDetails} placeholderTextColor="#777" multiline style={{ backgroundColor: '#111', color: 'white', padding: 15, borderRadius: 10, height: 150 }} />

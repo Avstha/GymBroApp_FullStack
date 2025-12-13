@@ -22,7 +22,7 @@ return <Text style={{ color: 'white' }}>Loading...</Text>;
 
 
 return (
-<View style={{ flex: 1, backgroundColor: 'black' }}>
+<View style={{ flex: 1, backgroundColor: 'black',  display:'flex', flexDirection:'column', justifyContent:'space-between' }}>
 <Logo />
 <View style={{ padding: 20 }}>
 <Text style={{ color: 'white', fontSize: 26, marginBottom: 10 }}>{workout.title}</Text>
