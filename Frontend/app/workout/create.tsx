@@ -3,6 +3,8 @@ import { View, TextInput, TouchableOpacity, Text } from 'react-native';
 import { useRouter } from 'expo-router';
 import Logo from '../components/Logo';
 import BottomNav from '../components/BottomNav';
+import BASE_IP from '@/BASE_IP';
+
 export default function CreateWorkout() {
 const router = useRouter();
 const [title, setTitle] = useState('');
@@ -10,7 +12,7 @@ const [details, setDetails] = useState('');
 
 
 const createWorkout = () => {
-fetch('http://localhost:8000/api/workouts/', {
+fetch(`${BASE_IP}/api/workouts/`, {
 method: 'POST',
 headers: { 'Content-Type': 'application/json' },
 body: JSON.stringify({ title, details })

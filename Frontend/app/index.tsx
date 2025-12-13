@@ -4,6 +4,7 @@ import Logo from './components/Logo';
 import BottomNav from './components/BottomNav';
 import { useRouter } from 'expo-router';
 import BASE_IP from '@/BASE_IP';
+
 export default function Home() {
 const router = useRouter();
 const [workouts, setWorkouts] = useState([]);
