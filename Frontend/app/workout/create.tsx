@@ -23,7 +23,7 @@ return (
 <Logo />
 <TextInput placeholder="Enter Title" value={title} onChangeText={setTitle} placeholderTextColor="#777" style={{ backgroundColor: '#111', color: 'white', padding: 15, borderRadius: 10, marginBottom: 20 }} />
 <TextInput placeholder="Enter Details" value={details} onChangeText={setDetails} placeholderTextColor="#777" multiline style={{ backgroundColor: '#111', color: 'white', padding: 15, borderRadius: 10, height: 150 }} />
-<TouchableOpacity onPress={createWorkout} style={{ backgroundColor: 'white', padding: 15, borderRadius: 10, marginTop: 20 }}>
+<TouchableOpacity onPress={createWorkout} style={{ backgroundColor: 'yellow', padding: 15, borderRadius: 10, marginTop: 20 }}>
 <Text style={{ color: 'black', fontSize: 18, textAlign: 'center' }}>Save</Text>
 </TouchableOpacity>
 <BottomNav />

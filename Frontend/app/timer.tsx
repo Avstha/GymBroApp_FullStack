@@ -35,15 +35,15 @@ return (
     <Text style={{ color: 'white', fontSize: 40, textAlign: 'center', marginVertical: 40 }}>{format(seconds)}</Text>
 
     <div style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:8 }}>
-        <TouchableOpacity onPress={start} style={{display:'flex', backgroundColor: 'white', padding: 15, borderRadius: 10 }}>
+        <TouchableOpacity onPress={start} style={{display:'flex', backgroundColor: 'green', padding: 10, borderRadius: 10 }}>
             <Text style={{ textAlign: 'center', fontSize: 20 }}>Start</Text>
         </TouchableOpacity>
 
-        <TouchableOpacity onPress={pause} style={{display:'flex', backgroundColor: 'yellow', padding: 15, borderRadius: 10 }}>
+        <TouchableOpacity onPress={pause} style={{display:'flex', backgroundColor: 'yellow', padding: 9, borderRadius: 10 }}>
             <Text style={{ textAlign: 'center', fontSize: 20 }}>Pause</Text>
         </TouchableOpacity>
 
-        <TouchableOpacity onPress={reset} style={{display:'flex', backgroundColor: 'red', padding: 15, borderRadius: 10 }}>
+        <TouchableOpacity onPress={reset} style={{display:'flex', backgroundColor: 'red', padding: 9, borderRadius: 10 }}>
             <Text style={{ textAlign: 'center', fontSize: 20 }}>Reset</Text>
         </TouchableOpacity>
     </div>
