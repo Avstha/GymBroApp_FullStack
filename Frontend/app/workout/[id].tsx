@@ -3,6 +3,7 @@ import { View, Text, TouchableOpacity } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import Logo from '../components/Logo';
 import BottomNav from '../components/BottomNav';
+import BASE_IP from '@/BASE_IP';
 export default function ViewWorkout() {
 const { id } = useLocalSearchParams();
 const router = useRouter();
@@ -10,7 +11,7 @@ const [workout, setWorkout] = useState(null);
 
 
 useEffect(() => {
-fetch(`http://localhost:8000/api/workouts/${id}/`)
+fetch(`${BASE_IP}/api/workouts/${id}/`)
 .then(res => res.json())
 .then(data => setWorkout(data));
 }, []);

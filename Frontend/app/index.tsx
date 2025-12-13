@@ -3,12 +3,13 @@ import { View, Text, ScrollView, TouchableOpacity } from 'react-native';
 import Logo from './components/Logo';
 import BottomNav from './components/BottomNav';
 import { useRouter } from 'expo-router';
+import BASE_IP from '@/BASE_IP';
 export default function Home() {
 const router = useRouter();
 const [workouts, setWorkouts] = useState([]);
 
 useEffect(() => {
-fetch('http://localhost:8000/api/workouts/')
+fetch(`${BASE_IP}/api/workouts/`)
 .then(res => res.json())
 .then(data => setWorkouts(data));
 }, []);

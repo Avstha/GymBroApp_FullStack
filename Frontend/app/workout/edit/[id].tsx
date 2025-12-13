@@ -3,6 +3,7 @@ import { View, TextInput, Text, TouchableOpacity } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import Logo from '../../components/Logo';
 import BottomNav from '../../components/BottomNav';
+import BASE_IP from '@/BASE_IP';
 export default function EditWorkout() {
 const { id } = useLocalSearchParams();
 const router = useRouter();
@@ -11,7 +12,7 @@ const [details, setDetails] = useState('');
 
 
 useEffect(() => {
-fetch(`http://localhost:8000/api/workouts/${id}/`)
+fetch(`${BASE_IP}/api/workouts/${id}/`)
 .then(res => res.json())
 .then(data => {
 setTitle(data.title);
@@ -21,7 +22,7 @@ setDetails(data.details);
 
 
 const updateWorkout = () => {
-fetch(`http://localhost:8000/api/workouts/${id}/`, {
+fetch(`${BASE_IP}/api/workouts/${id}/`, {
 method: 'PUT',
 headers: { 'Content-Type': 'application/json' },
 body: JSON.stringify({ title, details })
