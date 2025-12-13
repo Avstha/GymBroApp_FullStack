@@ -1,0 +1,7 @@
+IN CMD:
+ipconfig
+
+Take IPv4 address
+Change it in BASE_IP.ts
+
+then only run frontend
